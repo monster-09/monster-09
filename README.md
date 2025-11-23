@@ -1,6 +1,6 @@
 ### Hi there! 👋
 
-I'm Sravani, a passionate B.Tech student with a keen interest in technology and software development. Currently pursuing my Bachelors of technology at MallaReddy University, I'm always eager to explore new areas in the vast world of computer science.
+I'm Sravani, a passionate B.Tech student with a keen interest in technology and software development. Completed my Bachelors of technology at MallaReddy University, I'm always eager to explore new areas in the vast world of computer science.
 
 #### 🚀 Quick Overview
 
